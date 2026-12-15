@@ -208,7 +208,7 @@ It needs a POSIX system: paths are split on `/`, and the demo and the hooks are 
 
 # License
 
-MIT. The full text is in `LICENSE`.
+Apache 2.0. The full text is in `LICENSE`.
 
 # Built at San Diego AI Studio
 
